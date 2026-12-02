@@ -1,0 +1,14 @@
+kind = "xpost"
+xpost_id = "XPOST-20261202-000281"
+tweet_id = "TWEET-20261202-000281"
+subject = "Serenade and Laravel Rust"
+created_at = "2026-12-02T16:14:48.776159+01:00"
+model = "Copilot"
+tokens_in = 0
+tokens_out = 0
+cite = "https://serenade.rs"
+quote_tweet_id = "2127832722509107467"
+sources = [
+  "https://serenade.rs",
+  "https://x.com/laravel/status/2127832722509107467",
+]
