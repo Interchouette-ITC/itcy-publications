@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261204-000286"
+tweet_id = "TWEET-20261204-000286"
+subject = "Qwen 4 for coding"
+created_at = "2026-12-04T21:17:48.150376766+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 30810
+tokens_out = 255
+cite = "https://x.com/mervenoyann/status/2128943742493053132"
+quote_tweet_id = "2128943742493053132"
+sources = [
+  "https://x.com/mervenoyann/status/2128943742493053132",
+  "https://x.com/0xNaezoDev/status/2128946786676908392",
+  "https://x.com/boxwrenchx/status/2128946563892572312",
+]
