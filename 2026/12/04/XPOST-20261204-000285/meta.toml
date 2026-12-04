@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261204-000285"
+tweet_id = "TWEET-20261204-000285"
+subject = "Full Linux kernel  Fully in Rust Built in 7 hours of Gemini 4 Neon Swarm"
+created_at = "2026-12-04T17:47:52.412106340+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15191
+tokens_out = 80
+cite = "https://x.com/lxe/status/2128739098068414806"
+quote_tweet_id = "2128739098068414806"
+sources = [
+  "https://x.com/lxe/status/2128739098068414806",
+  "https://x.com/irabukht/status/2128894017798553689",
+  "https://x.com/signalfulnews/status/2128526857461182765",
+]
