@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261207-000289"
+tweet_id = "TWEET-20261207-000289"
+subject = "What is BN254, which crypto protocols rely on it and what would happen if it were broken? Here’s what you need to know."
+created_at = "2026-12-07T18:13:06.094345668+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 38092
+tokens_out = 294
+cite = "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto"
+quote_tweet_id = ""
+sources = [
+  "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+  "https://telegram.me/cointelegraph",
+  "https://www.tradingview.com/news/cointelegraph:a22532d27094b:0-bn254-explained-what-ethereum-s-warning-means-for-crypto",
+  "https://www.cryptopolitan.com/vitalik-backs-aztec-oxide-ethereum-bn254",
+]
