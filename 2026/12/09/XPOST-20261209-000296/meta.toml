@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261209-000296"
+tweet_id = "TWEET-20261209-000296"
+subject = "Amazon plans to use AI to rewrite most of its software Amazon is using AI tools to rewrite large volumes of Java code into Rust to reduce memory and CPU"
+created_at = "2026-12-09T18:08:25.107411104+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18352
+tokens_out = 89
+cite = "https://www.digitaltoday.co.kr/en/view/137233/amazon-rewrites-java-software-in-rust-amid-memory-shortages"
+quote_tweet_id = ""
+sources = [
+  "https://www.digitaltoday.co.kr/en/view/137233/amazon-rewrites-java-software-in-rust-amid-memory-shortages",
+  "https://www.kucoin.com/news/flash/amazon-uses-ai-to-rewrite-java-code-in-rust-reducing-cpu-and-memory-usage-by-up-to-90",
+  "https://longbridge.com/en/news/308202068",
+  "https://www.lookonchain.com/feeds/84970",
+  "https://www.nashnova.com/feed/special/amazon-uses-ai-to-rewrite-java-into-rust-cutting-resource-usage-by-up-to-90-19801",
+]
