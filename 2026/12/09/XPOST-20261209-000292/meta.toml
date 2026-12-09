@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261209-000292"
+tweet_id = "TWEET-20261209-000292"
+subject = "Google’s *Anneal — formal verification of Rust programs using Lean 4*"
+created_at = "2026-12-09T15:53:15.241800435+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15134
+tokens_out = 91
+cite = "https://x.com/DynamicWebPaige/status/2130324838728544686"
+quote_tweet_id = "2130324838728544686"
+sources = [
+  "https://x.com/DynamicWebPaige/status/2130324838728544686",
+  "https://x.com/itzka_shan/status/2130677112306597951",
+  "https://x.com/Corki_0x/status/2130676396057879008",
+]
