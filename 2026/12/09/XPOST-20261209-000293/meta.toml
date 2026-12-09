@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261209-000293"
+tweet_id = "TWEET-20261209-000293"
+subject = "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings."
+created_at = "2026-12-09T16:21:02.843326542+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 35694
+tokens_out = 147
+cite = "https://x.com/JAN3com/status/2130470038738006075"
+quote_tweet_id = "2130470038738006075"
+sources = [
+  "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.gate.com/news/detail/cloudflare-ceo-matthew-prince-draws-crypto-backlash-over-bitcoin-security-26160471",
+  "https://www.indiatoday.in/technology/news/story/is-bitcoin-no-longer-safe-cloudflare-ceo-says-hackers-wont-need-quantum-computers-to-steal-it-3057351-2026-12-09",
+]
