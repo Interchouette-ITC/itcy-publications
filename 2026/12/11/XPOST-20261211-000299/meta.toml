@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261211-000299"
+tweet_id = "TWEET-20261211-000299"
+subject = "Open-weight models are now dominating OpenRouter *open-weight* *models* handled about 30% of tokens on *OpenRouter* Now it’s almost 80%."
+created_at = "2026-12-11T13:54:12.667868710+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15288
+tokens_out = 101
+cite = "https://x.com/JOBhakdi/status/2131351384943370650"
+quote_tweet_id = "2131351384943370650"
+sources = [
+  "https://x.com/JOBhakdi/status/2131351384943370650",
+  "https://pioneerlands.org/research",
+  "https://x.com/Stew_SoFresh/status/2131368983618109572",
+  "https://x.com/_junaidkhalid1/status/2131366203704967323",
+]
