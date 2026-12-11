@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261211-000297"
+tweet_id = "TWEET-20261211-000297"
+subject = "Polymarket said the old CLOB couldn’t be saved"
+created_at = "2026-12-11T12:16:47.704818125+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15309
+tokens_out = 152
+cite = "https://x.com/devjoshstevens/status/2128127422692196501"
+quote_tweet_id = "2128127422692196501"
+sources = [
+  "https://x.com/devjoshstevens/status/2128127422692196501",
+  "https://x.com/gaserdgg/status/2131346400856178778",
+  "https://x.com/PolymarketBlitz/status/2131344242748346790",
+]
