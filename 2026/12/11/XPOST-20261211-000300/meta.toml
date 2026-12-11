@@ -1,0 +1,24 @@
+kind = "xpost"
+xpost_id = "XPOST-20261211-000300"
+tweet_id = "TWEET-20261211-000300"
+subject = "critical security vulnerabilitiy fix for Home assistant
+
+[operator rework] make it more neutral
+
+[operator rework] I SAID TO YOU NEUTRAL NO JOKES NO FUYCKING We also note that even verified accounts can stumble on facts; a builder’s habit is simply double-checking sources YPOU REWORK ENTIORELY THIS CRAP
+
+[operator rework] critical vulnerabilities in Python orjson in Dutch home platform Home Assistant
+
+[operator rework] critical vulnerabilities in Python orjson in Dutch home platform Home Assistant"
+created_at = "2026-12-11T16:14:01.352333536+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2331
+tokens_out = 94
+cite = "https://x.com/Frenck/status/2131382725030613161"
+quote_tweet_id = "2131382725030613161"
+sources = [
+  "https://x.com/Frenck/status/2131382725030613161",
+  "https://help.x.com/rules-and-policies/notices-on-x",
+  "https://x.com/OVY_CODER/status/2131407161121296847",
+  "https://x.com/OVY_CODER/status/2131407145732293001",
+]
