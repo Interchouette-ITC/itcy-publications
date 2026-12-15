@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261215-000306"
+tweet_id = "TWEET-20261215-000306"
+subject = "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries."
+created_at = "2026-12-15T15:16:32.444187036+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 17928
+tokens_out = 116
+cite = "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+quote_tweet_id = ""
+sources = [
+  "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign",
+  "https://techreport.com/news/software/vapor-panda-artex-ai-espionage-crowdstrike",
+  "https://mlq.ai/news/crowdstrike-says-china-linked-hackers-used-artex-ai-on-290-targets",
+]
