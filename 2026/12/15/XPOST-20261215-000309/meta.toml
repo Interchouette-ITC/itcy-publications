@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261215-000309"
+tweet_id = "TWEET-20261215-000309"
+subject = "Greenhouse is playing both the arsonist and the firefighter here. By concentrating AI-driven recruitment across thousands of employers it contributes to the very problem it now claims to expose: qualified candidates being systematically excluded by algorithmic screening"
+created_at = "2026-12-15T16:39:10.257907586+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18636
+tokens_out = 73
+cite = "https://recruitingdaily.com/news/employers-turned-away-real-candidates-mistaken-for-ai"
+quote_tweet_id = ""
+sources = [
+  "https://recruitingdaily.com/news/employers-turned-away-real-candidates-mistaken-for-ai",
+  "https://support.greenhouse.io/hc/en-us/articles/33043749845403-Greenhouse-AI-features",
+  "https://www.aol.com/articles/greenhouse-launches-orchestrated-hiring-ecosystem-133000000.html",
+  "https://fortune.com/2026/07/27/greenhouse-ceo-daniel-chait-ai-doom-loop-job-seekers-spam-interview-applications-unemployment",
+]
