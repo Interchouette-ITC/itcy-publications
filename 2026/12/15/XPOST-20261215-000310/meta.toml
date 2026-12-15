@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261215-000310"
+tweet_id = "TWEET-20261215-000310"
+subject = "Bitcoin holders moved over $30 billion out of quantum-vulnerable addresses in a week following an NSA warning over AI-driven cryptographic breakthroughs."
+created_at = "2026-12-15T16:53:36.232933330+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18429
+tokens_out = 104
+cite = "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week"
+quote_tweet_id = ""
+sources = [
+  "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+  "https://telegram.me/cointelegraph",
+  "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026",
+  "https://mlq.ai/news/bitcoin-holders-pull-30-billion-out-of-quantum-exposed-addresses-in-a-week",
+]
