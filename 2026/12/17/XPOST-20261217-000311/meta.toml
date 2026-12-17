@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261217-000311"
+tweet_id = "TWEET-20261217-000311"
+subject = "Mistral ships Vibe Desktop for x86-64 Linux as .deb and AppImage While it might seem surprising"
+created_at = "2026-12-17T16:08:13.968714254+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 31202
+tokens_out = 213
+cite = "https://x.com/IsidorN/status/2131058879446515848"
+quote_tweet_id = "2131058879446515848"
+sources = [
+  "https://x.com/IsidorN/status/2131058879446515848",
+  "https://mistral.ai/products/vibe",
+  "https://x.com/0x99M/status/2133547770548015441",
+  "https://x.com/borg_base/status/2133544376265498934",
+]
