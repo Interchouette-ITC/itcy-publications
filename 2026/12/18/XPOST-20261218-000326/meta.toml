@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261218-000326"
+tweet_id = "TWEET-20261218-000326"
+subject = "Rusty Teams replaces Microsoft’s desktop *client* not the underlying Microsoft Teams service. Its interface is native Rust/GPUI rather than Electron"
+created_at = "2026-12-18T17:15:15.963033918+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 17647
+tokens_out = 105
+cite = "https://www.it-connect.tech/rusty-teams-the-open-source-microsoft-teams-client-that-runs-on-linux"
+quote_tweet_id = ""
+sources = [
+  "https://www.it-connect.tech/rusty-teams-the-open-source-microsoft-teams-client-that-runs-on-linux",
+  "https://www.it-connect.fr",
+  "https://discord.gg/KMWN7TUQfm",
+  "https://www.gittrending.com/article/rusty-teams-a-fast-native-microsoft-teams-client",
+]
