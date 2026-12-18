@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261218-000314"
+tweet_id = "TWEET-20261218-000314"
+subject = "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029"
+created_at = "2026-12-18T12:43:50.313298965+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15523
+tokens_out = 89
+cite = "https://x.com/TheBlocktoApp/status/2133473492905406968"
+quote_tweet_id = "2133473492905406968"
+sources = [
+  "https://x.com/TheBlocktoApp/status/2133473492905406968",
+  "https://x.com/camp32236823/status/2133888873537348007",
+  "https://x.com/rod_mallo/status/2133888790586331596",
+]
