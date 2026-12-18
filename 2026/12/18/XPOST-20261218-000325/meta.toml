@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261218-000325"
+tweet_id = "TWEET-20261218-000325"
+subject = "*key figures from ACE’s latest transparency report 65000+ disputes* received since November 2024 *43000 disputes* between October 2025 and September 2026"
+created_at = "2026-12-18T16:52:04.643714778+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 36968
+tokens_out = 249
+cite = "https://bannedsocials.com/en/news/appeals-centre-europe-report-account-suspensions"
+quote_tweet_id = ""
+sources = [
+  "https://bannedsocials.com/en/news/appeals-centre-europe-report-account-suspensions",
+  "https://www.appealscentre.eu/wp-content/uploads/2026/11/11.2026-Transparency-Report-ENG.pdf",
+  "https://www.thejournal.ie/appeals-centre-europe-scam-report-7228351-Nov2026",
+  "https://gasa.org/knowledge-base/blog/report-finds-86-of-reviewed-scam-content-left-online-broke-platform-rules",
+  "https://markets.businessinsider.com/news/stocks/new-report-shows-social-media-platforms-are-failing-to-remove-fraud-and-scam-content-1036774536",
+]
