@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000337"
+tweet_id = "TWEET-20261221-000337"
+subject = "Rust Intelligence 0.4.0: rename a method in a library and completion in the calling crate can show the new signature while the library file is still open and unsaved. Go to Definition can follow fields and method results through a chain, and navigation follows public re-exports, unambiguous glob imports and nested macro_rules! expansions."
+created_at = "2026-12-21T23:14:31.612731671+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15583
+tokens_out = 82
+cite = "https://x.com/alex09x_dev/status/2134799578570641729"
+quote_tweet_id = "2134799578570641729"
+sources = [
+  "https://x.com/alex09x_dev/status/2134799578570641729",
+  "https://github.com/alex09x/rust-intelligence/releases/tag/v0.4.0",
+  "https://x.com/ChrisEvert0276/status/2135136829368074405",
+  "https://x.com/qumarl_hoda/status/2135136702549364762",
+]
