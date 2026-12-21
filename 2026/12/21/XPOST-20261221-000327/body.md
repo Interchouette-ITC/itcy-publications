@@ -1,6 +1,6 @@
 XPOST ID: XPOST-20261221-000327
 
-600 tokenised homes in Detroit now sit under a receiver 📜, while 14,000 French savers await answers from MP Patricia Lemoine. The court says one thing; the question written to Paris asks what happens next for those portfolios holding RealT tokens. 👀
+600 tokenised homes in Detroit now sit under a receiver 📜, while 14,000 French savers await answers from MP Patricia Lemoine. The court says one thing; the question written from Paris asks what happens next for those portfolios holding RealT tokens. 👀
 
 Is this just another case of crypto-bro hype meeting hard reality, or a turning point for tokenized real estate regulation?
 
