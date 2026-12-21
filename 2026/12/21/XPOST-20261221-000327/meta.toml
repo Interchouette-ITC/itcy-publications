@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000327"
+tweet_id = "TWEET-20261221-000327"
+subject = "Patricia Lemoine’s original written question to the government *RealT: a Detroit court puts 600 tokenised homes under a receiver"
+created_at = "2026-12-21T19:48:51.488316067+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18694
+tokens_out = 126
+cite = "https://www.seedcrypt.io/blog/realt-detroit-receivership-600-properties-14000-french-investors-question-lemoine"
+quote_tweet_id = ""
+sources = [
+  "https://www.seedcrypt.io/blog/realt-detroit-receivership-600-properties-14000-french-investors-question-lemoine",
+  "https://www.law360.com/articles/2561980/detroit-gets-receivership-of-600-properties-after-deal-default",
+  "https://tokenizedliving.com/realt-lawsuit-detroit-2026",
+  "https://cryptoast.fr/affaire-realt-patricia-lemoine-epargnants-francais",
+]
