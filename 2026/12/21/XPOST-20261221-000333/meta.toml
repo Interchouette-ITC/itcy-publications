@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000333"
+tweet_id = "TWEET-20261221-000333"
+subject = "Binance has imposed transaction restrictions on 16 entities, including KuCoin, following the EU’s 22nd package of sanctions against Russia."
+created_at = "2026-12-21T21:29:27.731173290+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 19041
+tokens_out = 93
+cite = "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
+quote_tweet_id = ""
+sources = [
+  "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+  "https://telegram.me/cointelegraph",
+  "https://cryptonews.net/news/market/33922678",
+  "https://finscans.com/news/2026/12/18/binance-blocks-transactions-with-16-entities-following-eu",
+]
