@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000332"
+tweet_id = "TWEET-20261221-000332"
+subject = "Attackers manipulated Bing’s organic search results to push malicious installation guides for Codex CLI, Claude Code, and other tools, potentially exposing corporate credentials and browser sessions."
+created_at = "2026-12-21T21:18:30.419241718+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18432
+tokens_out = 105
+cite = "https://www.infoworld.com/article/4263794/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk-2.html"
+quote_tweet_id = ""
+sources = [
+  "https://www.infoworld.com/article/4263794/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk-2.html",
+  "https://us.resources.infoworld.com",
+  "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
+  "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+  "https://www.bleepingcomputer.com/news/security/hackers-abuse-google-ads-bing-redirects-to-push-claude-clickfix-attacks",
+]
