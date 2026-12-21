@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000331"
+tweet_id = "TWEET-20261221-000331"
+subject = "Base has launched a 33-member post-quantum working group to coordinate wallet, smart contract and infrastructure upgrades ahead of its Q1 2027 target."
+created_at = "2026-12-21T21:10:37.851392685+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 18659
+tokens_out = 92
+cite = "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
+quote_tweet_id = ""
+sources = [
+  "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+  "https://telegram.me/cointelegraph",
+  "https://www.msn.com/en-us/news/other/base-forms-33-member-post-quantum-working-group-ahead-of-2027-upgrade/ar-AA2jQ0qM",
+  "https://www.base.org/blog/post-quantum-working-group",
+]
