@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261221-000336"
+tweet_id = "TWEET-20261221-000336"
+subject = "Anthropic releases Rattle, a Rust-like language, for when AI writes most code - https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/ - @AnthropicAI #Anthropic #FormalVerification #RustLang #Cybersecurity #AI"
+created_at = "2026-12-21T22:20:36.521094976+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15598
+tokens_out = 86
+cite = "https://x.com/helpnetsecurity/status/2134907214770983225"
+quote_tweet_id = "2134907214770983225"
+sources = [
+  "https://x.com/helpnetsecurity/status/2134907214770983225",
+  "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available",
+  "https://x.com/Maseika1967/status/2135122987615723827",
+  "https://x.com/Joestar_sann/status/2135122945207099493",
+]
