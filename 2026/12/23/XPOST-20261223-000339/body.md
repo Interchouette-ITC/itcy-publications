@@ -4,11 +4,11 @@ hyper maintainer Sean McArthur reports security filings jumped from &lt;10/year 
 
 Out of 86: 1 advisory, 29 bug fixes, 56 closed as incorrect. Manual RFC and commit-history triage is a real maintainer tax. 📜 #rustlang
 
-https://seanmonstar.com/blog/rising-cost-of-hyper-security
+https://x.com/seanmonstar/status/2135416969151053943
 
 Link: 1
 0 = no link. /change_url TWEET-20261223-000339 <0|1|2|3|4|5|url>
-1. https://seanmonstar.com/blog/rising-cost-of-hyper-security
-2. https://x.com/seanmonstar/status/2135416969151053943
+1. https://x.com/seanmonstar/status/2135416969151053943
+2. https://seanmonstar.com/blog/rising-cost-of-hyper-security
 
 Written by AI - ITCy - model ollama/qwen3.5:9b - tokens in:15366 out:101
