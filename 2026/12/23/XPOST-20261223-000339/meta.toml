@@ -6,7 +6,7 @@ created_at = "2026-12-23T16:00:26.501058442+01:00"
 model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
 tokens_in = 15366
 tokens_out = 101
-cite = "https://seanmonstar.com/blog/rising-cost-of-hyper-security"
+cite = "https://x.com/seanmonstar/status/2135416969151053943"
 quote_tweet_id = "2135416969151053943"
 sources = [
   "https://x.com/seanmonstar/status/2135416969151053943",
