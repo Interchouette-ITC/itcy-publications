@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261224-000342"
+tweet_id = "TWEET-20261224-000342"
+subject = "Laravel Rust 0.5 update with AI SDK and localization"
+created_at = "2026-12-24T19:11:22.083931988+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15467
+tokens_out = 129
+cite = "https://x.com/taylorotwell/status/2135418322514587818"
+quote_tweet_id = "2135418322514587818"
+sources = [
+  "https://x.com/taylorotwell/status/2135418322514587818",
+  "https://x.com/PovilasKorop/status/2136160213598195906",
+  "https://x.com/MrPunyapal/status/2136159745900007537",
+]
