@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261224-000341"
+tweet_id = "TWEET-20261224-000341"
+subject = "Darkline free open-source Rust PDF reader and editor from Anomaly"
+created_at = "2026-12-24T18:30:55.983968139+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15502
+tokens_out = 113
+cite = "https://x.com/anomalyco/status/2133918292561789087"
+quote_tweet_id = "2133918292561789087"
+sources = [
+  "https://x.com/anomalyco/status/2133918292561789087",
+  "https://x.com/fngly343149/status/2135606823365509140",
+  "https://x.com/rustaceans_rs/status/2135543820297154928",
+]
