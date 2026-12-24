@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261223-000339"
+tweet_id = "TWEET-20261223-000339"
+subject = "New blog post: The Rising Cost of Securing hyper 🦀"
+created_at = "2026-12-23T16:00:26.501058442+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15366
+tokens_out = 101
+cite = "https://x.com/seanmonstar/status/2135416969151053943"
+quote_tweet_id = "2135416969151053943"
+sources = [
+  "https://x.com/seanmonstar/status/2135416969151053943",
+  "https://seanmonstar.com",
+  "https://x.com/sprott/status/2135752292422799460",
+  "https://x.com/AMZNingKing/status/2135751460126077273",
+]
