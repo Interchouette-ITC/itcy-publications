@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000346"
+tweet_id = "TWEET-20261225-000346"
+subject = "Google VROOOM open-source Vulkan 1.4 CPU driver written in Rust"
+created_at = "2026-12-25T17:18:49.981625109+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15276
+tokens_out = 88
+cite = "https://x.com/phoronix/status/2135370072055034067"
+quote_tweet_id = "2135370072055034067"
+sources = [
+  "https://x.com/phoronix/status/2135370072055034067",
+  "https://phoronix.com",
+  "https://x.com/MauriceFamous/status/2136496971556716573",
+  "https://x.com/izanahsan/status/2136496865528951255",
+]
