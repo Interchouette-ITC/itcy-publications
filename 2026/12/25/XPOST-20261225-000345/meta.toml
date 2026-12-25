@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000345"
+tweet_id = "TWEET-20261225-000345"
+subject = "Inside Rust Program Management Fall 2026 update"
+created_at = "2026-12-25T03:21:34.425680805+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 17582
+tokens_out = 90
+cite = "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall"
+quote_tweet_id = "2136285976850743484"
+sources = [
+  "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall",
+  "https://www.rust-lang.org",
+  "https://github.com/rust-lang/goals/issues/653",
+  "https://apps.microsoft.com/detail/9n74nhxch1n6",
+  "https://x.com/Auldheid/status/2136285976850743484",
+]
