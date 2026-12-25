@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000351"
+tweet_id = "TWEET-20261225-000351"
+subject = "Mold 3.1 Rust linker adds macOS and Windows support"
+created_at = "2026-12-25T18:15:35.587486445+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15404
+tokens_out = 119
+cite = "https://x.com/rustaceans_rs/status/2136296060448391390"
+quote_tweet_id = "2136296060448391390"
+sources = [
+  "https://x.com/phoronix/status/2136054294348533924",
+  "https://phoronix.com",
+  "https://x.com/trinzu/status/2136511063751352562",
+  "https://x.com/StudioDeepotus/status/2136511063306678771",
+]
