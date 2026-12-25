@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000348"
+tweet_id = "TWEET-20261225-000348"
+subject = "Arbitrum returns 20.5 million dollars of frozen funds to Binance without the hacker key"
+created_at = "2026-12-25T17:46:17.478559014+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15141
+tokens_out = 114
+cite = "https://x.com/thechainreserve/status/2135348752227750284"
+quote_tweet_id = "2135348752227750284"
+sources = [
+  "https://x.com/WuBlockchain/status/2135042994881654959",
+  "https://x.com/0xnut6/status/2136503355513950418",
+  "https://x.com/CryptoTotem/status/2136493270146416989",
+]
