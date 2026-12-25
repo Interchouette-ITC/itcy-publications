@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000343"
+tweet_id = "TWEET-20261225-000343"
+subject = "SUOMIRAT Rust backdoor spread via ClickFix attacks"
+created_at = "2026-12-25T03:07:51.404869476+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15195
+tokens_out = 123
+cite = "https://x.com/elasticseclabs/status/2133956329882435617"
+quote_tweet_id = "2133956329882435617"
+sources = [
+  "https://x.com/elasticseclabs/status/2133956329882435617",
+  "https://go.es.io/4ABbvT0",
+  "https://x.com/LifeboatHQ/status/2136167477943971911",
+  "https://x.com/threatintel/status/2135663276021387621",
+]
