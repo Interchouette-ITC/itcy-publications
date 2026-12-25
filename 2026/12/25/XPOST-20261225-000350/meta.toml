@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261225-000350"
+tweet_id = "TWEET-20261225-000350"
+subject = "VectorWare ordinary Rust beats hand-tuned CUDA Smith-Waterman by 18 percent on GPUs"
+created_at = "2026-12-25T18:10:26.304466131+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15217
+tokens_out = 126
+cite = "https://x.com/vectorware/status/2135774108327805262"
+quote_tweet_id = "2135774108327805262"
+sources = [
+  "https://x.com/vectorware/status/2135774108327805262",
+  "https://vectorware.com",
+  "https://x.com/ChangqingXue/status/2136439321179861280",
+  "https://x.com/tirthaexe/status/2136401575098913114",
+]
