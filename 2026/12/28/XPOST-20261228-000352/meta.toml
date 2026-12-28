@@ -1,0 +1,21 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000352"
+tweet_id = "TWEET-20261228-000352"
+subject = "Google Cloud shuts down Blockchain Node Engine and Blockchain RPC
+
+[operator rework] replace \"rent space from one giant?\" to \"rent space from one giant? :owl:
+
+#GoogleCloud #Blockchain #Rust\"
+
+Rewrite shorter complete sentences. Maximum two tweets of 280 weighted characters including all hashtags, handles and links. Previous error: publish: cannot fit 551 weighted characters into two complete tweets (280 each); shorten the commentary or a sentence, never truncate"
+created_at = "2026-12-28T12:45:49.366503863+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2383
+tokens_out = 131
+cite = "https://x.com/_Mr_Value/status/2134024516414169401"
+quote_tweet_id = "2134024516414169401"
+sources = [
+  "https://x.com/_Mr_Value/status/2134024516414169401",
+  "https://x.com/SirJeetnot/status/2137515343719579824",
+  "https://x.com/aeonframework/status/2137514725202072062",
+]
