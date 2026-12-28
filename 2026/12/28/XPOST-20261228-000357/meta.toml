@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000357"
+tweet_id = "TWEET-20261228-000357"
+subject = "Inferrax open-source zero-Python Rust and Metal 4.1 LLM inference engine for Apple Silicon running 95B MoE in 23 GiB RAM"
+created_at = "2026-12-28T13:12:20.774363081+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15527
+tokens_out = 104
+cite = "https://x.com/eraznafre/status/2135770562417025069"
+quote_tweet_id = "2135770562417025069"
+sources = [
+  "https://x.com/eraznafre/status/2135770562417025069",
+  "https://x.com/CerebralCoding_/status/2137503723710509134",
+  "https://x.com/_sunbo/status/2137430517008224623",
+]
