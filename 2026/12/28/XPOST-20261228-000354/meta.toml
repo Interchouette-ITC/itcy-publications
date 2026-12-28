@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000354"
+tweet_id = "TWEET-20261228-000354"
+subject = "PyMilvus 3.0.6 supply-chain attack targeting cloud and AI developer credentials"
+created_at = "2026-12-28T12:57:43.775753588+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15357
+tokens_out = 96
+cite = "https://x.com/SocketSecurity/status/2135304122588893365"
+quote_tweet_id = "2135304122588893365"
+sources = [
+  "https://x.com/SocketSecurity/status/2135304122588893365",
+  "https://x.com/wlodarczykacper/status/2137516343830454664",
+  "https://x.com/Lhmisme/status/2137505864214892659",
+]
