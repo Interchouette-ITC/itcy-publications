@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000355"
+tweet_id = "TWEET-20261228-000355"
+subject = "agendelion Rust TUI built with Ratatui by Orhun Parmaksız to manage parallel AI coding agent sessions in the terminal"
+created_at = "2026-12-28T13:02:03.969659941+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15290
+tokens_out = 76
+cite = "https://x.com/orhundev/status/2135336425109270741"
+quote_tweet_id = "2135336425109270741"
+sources = [
+  "https://x.com/orhundev/status/2135336425109270741",
+  "https://x.com/benjitusk/status/2137407944207532333",
+  "https://x.com/HSV25AI/status/2137239398370652375",
+]
