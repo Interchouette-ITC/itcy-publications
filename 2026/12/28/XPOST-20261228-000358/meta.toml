@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000358"
+tweet_id = "TWEET-20261228-000358"
+subject = "Telegram open-sources TinyASR offline speech recognition in Rust and WebAssembly"
+created_at = "2026-12-28T13:23:02.187509352+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15586
+tokens_out = 139
+cite = "https://x.com/leopold_dsgn/status/2137198776020512920"
+quote_tweet_id = "2137198776020512920"
+sources = [
+  "https://x.com/leopold_dsgn/status/2137198776020512920",
+  "https://huggingface.co",
+  "https://x.com/osbyrneagain/status/2137514930341331130",
+  "https://x.com/AYUSHKUMAR82274/status/2137511384338546820",
+]
