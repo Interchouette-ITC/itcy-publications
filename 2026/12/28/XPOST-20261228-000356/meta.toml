@@ -1,0 +1,14 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000356"
+tweet_id = "TWEET-20261228-000356"
+subject = "Linux 7.5 merges experimental RXArray Rust module for kernel XArray data structure"
+created_at = "2026-12-28T13:06:56.520740185+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15497
+tokens_out = 74
+cite = "https://x.com/phoronix/status/2135690996608557356"
+quote_tweet_id = "2135690996608557356"
+sources = [
+  "https://x.com/phoronix/status/2135690996608557356",
+  "https://phoronix.com",
+]
