@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261228-000360"
+tweet_id = "TWEET-20261228-000360"
+subject = "\"2027 will be a pivotal year for Rust\": three forces shaping Rust's next chapter"
+created_at = "2026-12-28T13:59:54.192371582+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15320
+tokens_out = 133
+cite = "https://x.com/rustaceans_rs/status/2135479502943797286"
+quote_tweet_id = "2135479502943797286"
+sources = [
+  "https://x.com/rustaceans_rs/status/2135479502943797286",
+  "https://x.com/btgvoice/status/2137534082179342737",
+  "https://x.com/therealdibbz/status/2137534047483998566",
+]
