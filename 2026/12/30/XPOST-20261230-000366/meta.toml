@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000366"
+tweet_id = "TWEET-20261230-000366"
+subject = "Arbor graph-native code intelligence written in Rust"
+created_at = "2026-12-30T13:29:40.961943997+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15375
+tokens_out = 73
+cite = "https://x.com/rustaceans_rs/status/2138070150905499683"
+quote_tweet_id = "2138070150905499683"
+sources = [
+  "https://x.com/rustaceans_rs/status/2138070150905499683",
+  "https://github.com",
+  "https://x.com/SharperStatemen/status/2138092856170651922",
+  "https://x.com/MisterWayne/status/2138060844332441985",
+]
