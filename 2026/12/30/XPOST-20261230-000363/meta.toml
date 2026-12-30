@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000363"
+tweet_id = "TWEET-20261230-000363"
+subject = "Parcel 3 alpha rewritten in Rust
+
+[operator rework] name Parcel 3 explicitly as the bundler rewritten in Rust"
+created_at = "2026-12-30T13:12:40.345441642+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2251
+tokens_out = 73
+cite = "https://x.com/devongovett/status/2118017692838015150"
+quote_tweet_id = "2118017692838015150"
+sources = [
+  "https://x.com/devongovett/status/2118017692838015150",
+  "https://x.com/mazhar_muhmand/status/2138246746988024182",
+  "https://x.com/GauravUmak37738/status/2138242165583269914",
+]
