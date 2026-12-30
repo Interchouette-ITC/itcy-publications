@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000369"
+tweet_id = "TWEET-20261230-000369"
+subject = "Open-weight models replace cloud LLMs"
+created_at = "2026-12-30T13:43:10.181370390+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15581
+tokens_out = 79
+cite = "https://x.com/InfoWorld/status/2138026038441480605"
+quote_tweet_id = "2138026038441480605"
+sources = [
+  "https://x.com/InfoWorld/status/2138026038441480605",
+  "https://spr.ly/6013BKMrFb",
+  "https://x.com/cloutifs/status/2138254507066749306",
+  "https://x.com/TevinMacharia/status/2138254506030756098",
+]
