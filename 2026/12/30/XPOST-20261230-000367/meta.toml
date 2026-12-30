@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000367"
+tweet_id = "TWEET-20261230-000367"
+subject = "RustFS 1.1.0 ships S3 over RDMA in production"
+created_at = "2026-12-30T13:34:05.340422734+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15376
+tokens_out = 130
+cite = "https://x.com/RustFSofficial/status/2137910255413764488"
+quote_tweet_id = "2137910255413764488"
+sources = [
+  "https://x.com/RustFSofficial/status/2137910255413764488",
+  "https://x.com/andrewyatesai/status/2138124517012832557",
+  "https://x.com/vishctx/status/2138056009969205619",
+]
