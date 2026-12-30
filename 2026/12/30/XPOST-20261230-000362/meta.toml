@@ -1,0 +1,17 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000362"
+tweet_id = "TWEET-20261230-000362"
+subject = "Google prototypes Chrome's tabs address bar and toolbar in Rust for Windows 11 and Mac
+
+[operator rework] rewrite the awkward phrasing into clear natural English about Google prototyping Chrome's UI in Rust"
+created_at = "2026-12-30T13:08:16.896186855+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2304
+tokens_out = 107
+cite = "https://x.com/WindowsLatest/status/2137698199297249476"
+quote_tweet_id = "2137698199297249476"
+sources = [
+  "https://x.com/rustaceans_rs/status/2137991806101213518",
+  "https://x.com/Alan_Kenchan/status/2138245781073109071",
+  "https://x.com/ToxicBanned/status/2138245695362478294",
+]
