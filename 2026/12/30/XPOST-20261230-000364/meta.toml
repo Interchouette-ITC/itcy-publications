@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000364"
+tweet_id = "TWEET-20261230-000364"
+subject = "Reylo compile-time checked SQL for Rust on SQLx"
+created_at = "2026-12-30T13:18:29.310705376+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15319
+tokens_out = 135
+cite = "https://x.com/ayushagarwal027/status/2137199493351342324"
+quote_tweet_id = "2137199493351342324"
+sources = [
+  "https://x.com/ayushagarwal027/status/2137199493351342324",
+  "https://x.com/ayushagarwal027/status/2137912638218916130",
+  "https://x.com/colinhacks/status/2136218782310047947",
+]
