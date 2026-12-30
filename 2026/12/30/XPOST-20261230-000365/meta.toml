@@ -1,0 +1,16 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000365"
+tweet_id = "TWEET-20261230-000365"
+subject = "Anthropic pulls the Umber Finch fingerprinting module from Claude Desktop"
+created_at = "2026-12-30T13:23:09.209838292+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 30972
+tokens_out = 189
+cite = "https://x.com/DecryptMedia/status/2137965753546502455"
+quote_tweet_id = "2137965753546502455"
+sources = [
+  "https://x.com/DecryptMedia/status/2137965753546502455",
+  "https://decrypt.co",
+  "https://x.com/kabelsalat_info/status/2138249501248782766",
+  "https://x.com/AiRaForSupra/status/2138249499701309873",
+]
