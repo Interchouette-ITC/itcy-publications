@@ -1,0 +1,18 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000368"
+tweet_id = "TWEET-20261230-000368"
+subject = "Crypto hack losses hit a record 9 billion dollars in 2026
+
+[operator rework] write in our own voice instead of copying DefiLlama's wording like \"Our hacks dashboard\""
+created_at = "2026-12-30T13:38:30.450062243+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2358
+tokens_out = 152
+cite = "https://x.com/DefiLlama/status/2137968768903192903"
+quote_tweet_id = "2137968768903192903"
+sources = [
+  "https://x.com/DefiLlama/status/2137968768903192903",
+  "https://DefiLlama.com",
+  "https://x.com/OldmanScalping/status/2138253365670985904",
+  "https://x.com/RoastedFamous/status/2138253255532576795",
+]
