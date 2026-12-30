@@ -1,0 +1,15 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000370"
+tweet_id = "TWEET-20261230-000370"
+subject = "Rust AI agent cold-starts in 55 ms on AWS Lambda"
+created_at = "2026-12-30T13:47:36.359063986+01:00"
+model = "load=short-load/cite+web+x | tweet=ollama/qwen3.5:9b"
+tokens_in = 15324
+tokens_out = 89
+cite = "https://x.com/FrancescoCiull4/status/2137912899448537162"
+quote_tweet_id = "2137912899448537162"
+sources = [
+  "https://x.com/FrancescoCiull4/status/2137912899448537162",
+  "https://x.com/shikhanirankari/status/2138255030100902120",
+  "https://x.com/VishalOnData/status/2138255028314083600",
+]
