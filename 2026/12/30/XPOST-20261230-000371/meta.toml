@@ -1,0 +1,18 @@
+kind = "xpost"
+xpost_id = "XPOST-20261230-000371"
+tweet_id = "TWEET-20261230-000371"
+subject = "Sanderling a 100 percent Rust browser built on Servo
+
+[operator rework] fix the broken sentence \"both written in. :crab: Rust.\" into clear English"
+created_at = "2026-12-30T13:51:48.247437404+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 2324
+tokens_out = 119
+cite = "https://x.com/getsanderling/status/2136622594254307437"
+quote_tweet_id = "2136622594254307437"
+sources = [
+  "https://x.com/getsanderling/status/2136622594254307437",
+  "https://sanderlingbrowser.com",
+  "https://x.com/rammcodes/status/2138166235296829916",
+  "https://x.com/runtimewire/status/2138073262508700085",
+]
